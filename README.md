@@ -1,6 +1,6 @@
 # pens-fleet
 
-Live catalog of every owned repo in the pens Pens, auto-generated from GitHub
+Live catalog of every owned repo in the pens, auto-generated from GitHub
 metadata daily. Searchable/filterable static page — no framework.
 
 - `gen.py` — pulls `user/repos` metadata, embeds JSON into `index.template.html` -> `index.html`
